@@ -8,32 +8,28 @@ This repository contains an IT Spend Analysis Dashboard built using Microsoft Po
 The project was evaluated by IITM and awarded an Excellence Certificate for outstanding performance.
 <br>
 <br>
-🏆 **Certification & Evaluation**
+<br>
 
-Final Score: 92 / 100<br>
-Certificate Category: 🥇 Excellence Certificate<br>
-
-Evaluation Breakdown:<br>
-
+🏆 **Certification & Evaluation**<br>
+Score Breakdown:<br>
 Data Preparation: 19 / 20<br>
-
 Data Modeling: 25 / 25<br>
-
 DAX Measures: 18 / 20<br>
-
 Report Design: 17 / 20<br>
-
 Submission Quality: 13 / 15<br>
-
-
+<br>
+📜 Certificate issued by IIT Madras (IITM)<br>
 <br>
 <br>
-📜 Certificate issued by IIT Madras (IITM)
+### 🏆 IIT Madras – Excellence Certificate
+![Power BI Excellence Certificate](23F3002440_Power_BI_certificate_page-0001.jpg)
+
 
 🚀 **Project Overview**
 
 The objective of this project is to analyze IT expenditure data and present meaningful business insights through interactive dashboards.
 The dashboard enables stakeholders to track IT spend trends across countries, regions, months, and business areas.
+<br>
 <br>
 <br>
 🛠️ **Tools & Technologies**
@@ -88,12 +84,19 @@ Country-wise
 
 Business Area-wise
 
-📸 Project Screenshots
-🔹 Data Model View
+<br>
+<br>
+<br>
+📸 **Project Screenshots**
+🔹 Task 1 – Data Model & Relationships
+### 🔹 Task 1 – Data Model & Relationships
+![Task 1 Data Model](task1_-23f3002440.png)
 
-🔹 IT Spend Analysis Dashboard
+🔹 Task 2 – IT Spend Analysis Dashboard
 
-📌 Note: Screenshots are added in the screenshots/ folder.
+### 🔹 Task 2 – IT Spend Analysis Dashboard
+![Task 2 Dashboard](task2_-23f3002440.png)
+
 
 📜 Certification Screenshot
 🏅 IIT Madras – Excellence Certificate
