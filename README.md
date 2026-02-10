@@ -22,7 +22,7 @@ Submission Quality: 13 / 15<br>
 <br>
 <br>
 ### 🏆 IIT Madras – Excellence Certificate
-![Power BI Excellence Certificate](23F3002440_Power_BI_certificate_page-0001.jpg)
+![Power BI Excellence Certificate](23F3002440_Power%20BI_certificate_page-0001.jpg)
 
 
 🚀 **Project Overview**
@@ -88,14 +88,15 @@ Business Area-wise
 <br>
 <br>
 📸 **Project Screenshots**
-🔹 Task 1 – Data Model & Relationships
-### 🔹 Task 1 – Data Model & Relationships
-![Task 1 Data Model](task1_-23f3002440.png)
 
-🔹 Task 2 – IT Spend Analysis Dashboard
+### 🔹 Task 1 – Data Model & Relationships
+![Task 1 Data Model](task1%20-%2023f3002440.png)
+
+
 
 ### 🔹 Task 2 – IT Spend Analysis Dashboard
-![Task 2 Dashboard](task2_-23f3002440.png)
+![Task 2 Dashboard](task2%20-%2023f3002440.png)
+
 
 
 📜 Certification Screenshot
