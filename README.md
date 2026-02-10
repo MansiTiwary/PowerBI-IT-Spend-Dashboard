@@ -17,6 +17,7 @@ Data Modeling: 25 / 25<br>
 DAX Measures: 18 / 20<br>
 Report Design: 17 / 20<br>
 Submission Quality: 13 / 15<br>
+Total Marks Awarded : 92/100<br>
 <br>
 📜 Certificate issued by IIT Madras (IITM)<br>
 <br>
