@@ -42,6 +42,9 @@ Data Modeling (Star Schema)
 
 Interactive Visualizations & Slicers
 
+<br>
+<br>
+<br>
 🧩 Data Model
 
 The dashboard follows a Star Schema design:
@@ -65,29 +68,23 @@ Department
 Region
 
 This structure ensures optimized performance and accurate aggregations.
-
-📈 Dashboard Features
-
-✅ Total IT Spend KPI
-
-🌍 IT Spend by Country
-
-📆 Monthly IT Spend Trend
-
-🏢 IT Spend by Business Area
-
-🌎 IT Spend by Sales Region
-
-🎛️ Interactive Filters & Slicers
-
-Country-wise
-
-Business Area-wise
+<br>
+<br>
+<br>
+### 📈 Dashboard Features<br>
+✅ Total IT Spend KPI<br>
+🌍 IT Spend by Country<br>
+📆 Monthly IT Spend Trend<br>
+🏢 IT Spend by Business Area<br>
+🌎 IT Spend by Sales Region<br>
+🎛️ Interactive Filters & Slicers<br>
+Country-wise<br>
+Business Area-wise<br>
 
 <br>
 <br>
 <br>
-📸 **Project Screenshots**
+ 📸 <b>Project Screenshots</b>
 
 ### 🔹 Task 1 – Data Model & Relationships
 ![Task 1 Data Model](task1%20-%2023f3002440.png)
@@ -98,45 +95,28 @@ Business Area-wise
 ![Task 2 Dashboard](task2%20-%2023f3002440.png)
 
 
-
-📜 Certification Screenshot
-🏅 IIT Madras – Excellence Certificate
-
-📌 Certificate image is stored in the certification/ folder.
 <br>
 <br>
 <br>
 🎯 Key Learnings
-
 Hands-on experience with Power BI data modeling
-
 Creating relationships between fact and dimension tables
-
 Writing DAX measures for KPIs and trend analysis
-
 Designing professional, business-ready dashboards
-
 Applying BI concepts to real-world datasets
-<br>
-<br>
-🏫 Workshop Credit
 
+<br>
+<br>
+<br>
+🏫 Workshop Credit<br>
 This project was completed as part of a Power BI Workshop conducted by IIT Madras (IITM) – BS Degree Program Support.
 
 <br>
 <br>
-🚀 Future Enhancements
-
-Drill-through reports for deeper analysis
-
-Forecasting IT spend trends
-
-Performance optimization using advanced DAX
+<br>
+🚀 Future Enhancements<br>
+Drill-through reports for deeper analysis<br>
+Forecasting IT spend trends<br>
+Performance optimization using advanced DAX<br>
 
 
-
-Create a LinkedIn post announcing your Excellence Certificate
-
-Make a short README version for quick viewing
-
-Just say ✨
