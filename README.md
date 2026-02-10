@@ -1,37 +1,42 @@
 # PowerBI-IT-Spend-Dashboard
 Learned end-to-end IT Spend Analysis using Power BI during an IIT Madras (IITM) workshop, covering data modeling, DAX, and interactive dashboard design.
 
-📊 IT Spend Analysis Dashboard | Power BI
+📊 **IT Spend Analysis Dashboard | Power BI**
 
-This repository contains an IT Spend Analysis Dashboard built using Microsoft Power BI as part of a workshop conducted by IIT Madras (IITM) – BS Degree Support.
+This repository contains an IT Spend Analysis Dashboard built using Microsoft Power BI as part of a workshop conducted by IIT Madras (IITM) – BS Degree in Data Science and Application.
 
 The project was evaluated by IITM and awarded an Excellence Certificate for outstanding performance.
+<br>
+<br>
+🏆 **Certification & Evaluation**
 
-🏆 Certification & Evaluation
+Final Score: 92 / 100<br>
+Certificate Category: 🥇 Excellence Certificate<br>
 
-Final Score: 92 / 100
-Certificate Category: 🥇 Excellence Certificate
+Evaluation Breakdown:<br>
 
-Evaluation Breakdown:
+Data Preparation: 19 / 20<br>
 
-Data Preparation: 19 / 20
+Data Modeling: 25 / 25<br>
 
-Data Modeling: 25 / 25
+DAX Measures: 18 / 20<br>
 
-DAX Measures: 18 / 20
+Report Design: 17 / 20<br>
 
-Report Design: 17 / 20
+Submission Quality: 13 / 15<br>
 
-Submission Quality: 13 / 15
 
+<br>
+<br>
 📜 Certificate issued by IIT Madras (IITM)
 
-🚀 Project Overview
+🚀 **Project Overview**
 
 The objective of this project is to analyze IT expenditure data and present meaningful business insights through interactive dashboards.
 The dashboard enables stakeholders to track IT spend trends across countries, regions, months, and business areas.
-
-🛠️ Tools & Technologies
+<br>
+<br>
+🛠️ **Tools & Technologies**
 
 Microsoft Power BI
 
@@ -94,7 +99,9 @@ Business Area-wise
 🏅 IIT Madras – Excellence Certificate
 
 📌 Certificate image is stored in the certification/ folder.
-
+<br>
+<br>
+<br>
 🎯 Key Learnings
 
 Hands-on experience with Power BI data modeling
@@ -106,11 +113,14 @@ Writing DAX measures for KPIs and trend analysis
 Designing professional, business-ready dashboards
 
 Applying BI concepts to real-world datasets
-
+<br>
+<br>
 🏫 Workshop Credit
 
 This project was completed as part of a Power BI Workshop conducted by IIT Madras (IITM) – BS Degree Program Support.
 
+<br>
+<br>
 🚀 Future Enhancements
 
 Drill-through reports for deeper analysis
@@ -119,25 +129,7 @@ Forecasting IT spend trends
 
 Performance optimization using advanced DAX
 
-⭐ If you like this project, feel free to star the repository!
 
-💡 Pro tip (very important for placements)
-
-Create folders like this in your repo:
-
-📁 screenshots
-   ├── data-model.png
-   └── dashboard.png
-
-📁 certification
-   └── excellence-certificate.png
-
-
-If you want, I can:
-
-Rewrite this for top-tier internship resumes
-
-Help you explain this project confidently in interviews
 
 Create a LinkedIn post announcing your Excellence Certificate
 
